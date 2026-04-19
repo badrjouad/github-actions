@@ -1,0 +1,10 @@
+name: firt workflow
+on: workflow_dispatch
+jobs:
+  first-job:
+      runs-on: uubuntu-latest
+      steps:
+        - name: Print something
+        - run: echo "Hello"
+        - name: Print Bye
+        - run: echo "Bye"
