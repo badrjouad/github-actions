@@ -2,9 +2,9 @@ name: firt workflow
 on: workflow_dispatch
 jobs:
   first-job:
-      runs-on: uubuntu-latest
+      runs-on: ubuntu-latest
       steps:
         - name: Print something
-        - run: echo "Hello"
+          run: echo "Hello"
         - name: Print Bye
-        - run: echo "Bye"
+          run: echo "Bye"
